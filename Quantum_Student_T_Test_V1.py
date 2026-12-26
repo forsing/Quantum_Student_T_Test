@@ -65,9 +65,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_2994.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_plus_1750.csv"),
+    Path("/data/loto7_4744_k103.csv"),
+    Path("/data/loto7_4744_k103_loto_2994.csv"),
+    Path("/data/loto7_4744_k103_loto_plus_1750.csv"),
 )
 
 
@@ -3826,19 +3826,19 @@ loto7_4744_k103.csv
 VALIDACIJA | NLL 16.54712070
 TEST       | NLL 16.55010105
 STUDENT    | t = +0.488748
-NEXT       | 01 05 08 23 24 33 34
+NEXT       | 01 x 08 y 24 z 34
 
 loto7_4744_k103_loto_2994.csv
 VALIDACIJA | NLL 16.54856633
 TEST       | NLL 16.54929298
 STUDENT    | t = +0.273973
-NEXT       | 03 13 16 21 22 23 24
+NEXT       | 03 x 16 y 22 z 24
 
 loto7_4744_k103_loto_plus_1750.csv
 VALIDACIJA | NLL 16.55065137
 TEST       | NLL 16.55190668
 STUDENT    | t = +1.529781
-NEXT       | 04 08 23 26 29 32 34
+NEXT       | 04 x 23 y 29 z 34
 
 ==================================================================
 """
